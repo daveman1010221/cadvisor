@@ -177,6 +177,7 @@ func processMounts(mounts []*mount.Info, excludedMountpointPrefixes []string) ma
 		// all ext and nfs systems are checked through prefix
 		// because there are a number of families (e.g., ext3, ext4, nfs3, nfs4...)
 		"btrfs":   true,
+		"f2fs":    true,
 		"overlay": true,
 		"tmpfs":   true,
 		"xfs":     true,
